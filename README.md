@@ -150,6 +150,49 @@ danny@barcelona:~$ cat perfil.json
 
 ---
 
+## ⚙️ Automatización y sysadmin
+
+<p align="center"><sub>Herramientas para que las máquinas trabajen por mí. La estrella es <a href="https://github.com/dannymedinacoronel/RunWindowsRun"><b>RunWindowsRun</b></a>; estos son los scripts del día a día.</sub></p>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/dannymedinacoronel/desinstalar_onedrive"><img src="assets/projects/script-onedrive.jpg" alt="Desinstalar OneDrive" width="100%" /></a>
+      <b><a href="https://github.com/dannymedinacoronel/desinstalar_onedrive">Desinstalar OneDrive</a></b><br/>
+      <sub>Elimina OneDrive por completo de Windows.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/dannymedinacoronel/Refresh_And_New_IP"><img src="assets/projects/script-newip.jpg" alt="Refresh &amp; New IP" width="100%" /></a>
+      <b><a href="https://github.com/dannymedinacoronel/Refresh_And_New_IP">Refresh &amp; New IP</a></b><br/>
+      <sub>Renueva las interfaces y pide una IP nueva.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/dannymedinacoronel/Borrar_Politicas_Chome"><img src="assets/projects/script-chrome.jpg" alt="Borrar políticas de Chrome" width="100%" /></a>
+      <b><a href="https://github.com/dannymedinacoronel/Borrar_Politicas_Chome">Borrar políticas de Chrome</a></b><br/>
+      <sub>Limpia políticas forzadas u obsoletas.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/dannymedinacoronel/SCRIPTS_WINDOWS"><img src="assets/projects/script-windows.jpg" alt="Scripts Windows" width="100%" /></a>
+      <b><a href="https://github.com/dannymedinacoronel/SCRIPTS_WINDOWS">Scripts Windows</a></b><br/>
+      <sub>PowerShell y Batch para entornos corporativos.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/dannymedinacoronel/SCRIPTS_BASH"><img src="assets/projects/script-bash.jpg" alt="Scripts Bash" width="100%" /></a>
+      <b><a href="https://github.com/dannymedinacoronel/SCRIPTS_BASH">Scripts Bash</a></b><br/>
+      <sub>Usuarios, grupos, red y DHCP en Linux.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/dannymedinacoronel/StartXampScript"><img src="assets/projects/script-xampp.jpg" alt="StartXampScript" width="100%" /></a>
+      <b><a href="https://github.com/dannymedinacoronel/StartXampScript">StartXampScript</a></b><br/>
+      <sub>Arranca XAMPP y el entorno de desarrollo local.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 🌐 Webs y clientes
 
 <table>
@@ -193,22 +236,6 @@ danny@barcelona:~$ cat perfil.json
 |---|---|
 | 📡 [Dron Hack V5 — ASIX 2020](https://github.com/dannymedinacoronel/Proyecto_final_Asix2020) | El origen de la auditoría móvil: versión 5 del dron con herramientas ofensivas. |
 | 🎯 [HACKINGFINALPROJECT](https://github.com/dannymedinacoronel/HACKINGFINALPROJECT) | Scripts ofensivos, pruebas de penetración y explotación controlada de vulnerabilidades. |
-
-</details>
-
-<details>
-<summary><b>⚙️ Automatización y sysadmin — scripts</b></summary>
-<br/>
-
-| Script | Qué hace |
-|---|---|
-| ⚡ [RunWindowsRun](https://github.com/dannymedinacoronel/RunWindowsRun) | Diagnóstico y 29 ajustes reversibles para Windows 10/11. |
-| 🛑 [Desinstalar OneDrive](https://github.com/dannymedinacoronel/desinstalar_onedrive) | Elimina OneDrive por completo de Windows. |
-| 🌐 [Refresh & New IP](https://github.com/dannymedinacoronel/Refresh_And_New_IP) | Renueva las interfaces de red y pide una IP nueva. |
-| 🚫 [Borrar políticas de Chrome](https://github.com/dannymedinacoronel/Borrar_Politicas_Chome) | Limpia políticas forzadas u obsoletas de Google Chrome. |
-| 💻 [Scripts Windows](https://github.com/dannymedinacoronel/SCRIPTS_WINDOWS) | PowerShell para administrar equipos y entornos corporativos. |
-| 🐧 [Scripts Bash](https://github.com/dannymedinacoronel/SCRIPTS_BASH) | Automatización de tareas en Linux. |
-| 🧰 [StartXampScript](https://github.com/dannymedinacoronel/StartXampScript) | Arranca XAMPP y el entorno de desarrollo local. |
 
 </details>
 
