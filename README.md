@@ -157,34 +157,34 @@ danny@barcelona:~$ cat perfil.json
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/dannymedinacoronel/desinstalar_onedrive"><img src="assets/projects/script-onedrive.jpg" alt="Desinstalar OneDrive" width="100%" /></a>
+      <a href="https://github.com/dannymedinacoronel/desinstalar_onedrive"><img src="assets/projects/script-onedrive.jpg?v=2" alt="Desinstalar OneDrive" width="100%" /></a>
       <b><a href="https://github.com/dannymedinacoronel/desinstalar_onedrive">Desinstalar OneDrive</a></b><br/>
       <sub>Elimina OneDrive por completo de Windows.</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/dannymedinacoronel/Refresh_And_New_IP"><img src="assets/projects/script-newip.jpg" alt="Refresh &amp; New IP" width="100%" /></a>
+      <a href="https://github.com/dannymedinacoronel/Refresh_And_New_IP"><img src="assets/projects/script-newip.jpg?v=2" alt="Refresh &amp; New IP" width="100%" /></a>
       <b><a href="https://github.com/dannymedinacoronel/Refresh_And_New_IP">Refresh &amp; New IP</a></b><br/>
       <sub>Renueva las interfaces y pide una IP nueva.</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/dannymedinacoronel/Borrar_Politicas_Chome"><img src="assets/projects/script-chrome.jpg" alt="Borrar políticas de Chrome" width="100%" /></a>
+      <a href="https://github.com/dannymedinacoronel/Borrar_Politicas_Chome"><img src="assets/projects/script-chrome.jpg?v=2" alt="Borrar políticas de Chrome" width="100%" /></a>
       <b><a href="https://github.com/dannymedinacoronel/Borrar_Politicas_Chome">Borrar políticas de Chrome</a></b><br/>
       <sub>Limpia políticas forzadas u obsoletas.</sub>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/dannymedinacoronel/SCRIPTS_WINDOWS"><img src="assets/projects/script-windows.jpg" alt="Scripts Windows" width="100%" /></a>
+      <a href="https://github.com/dannymedinacoronel/SCRIPTS_WINDOWS"><img src="assets/projects/script-windows.jpg?v=2" alt="Scripts Windows" width="100%" /></a>
       <b><a href="https://github.com/dannymedinacoronel/SCRIPTS_WINDOWS">Scripts Windows</a></b><br/>
       <sub>PowerShell y Batch para entornos corporativos.</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/dannymedinacoronel/SCRIPTS_BASH"><img src="assets/projects/script-bash.jpg" alt="Scripts Bash" width="100%" /></a>
+      <a href="https://github.com/dannymedinacoronel/SCRIPTS_BASH"><img src="assets/projects/script-bash.jpg?v=2" alt="Scripts Bash" width="100%" /></a>
       <b><a href="https://github.com/dannymedinacoronel/SCRIPTS_BASH">Scripts Bash</a></b><br/>
       <sub>Usuarios, grupos, red y DHCP en Linux.</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/dannymedinacoronel/StartXampScript"><img src="assets/projects/script-xampp.jpg" alt="StartXampScript" width="100%" /></a>
+      <a href="https://github.com/dannymedinacoronel/StartXampScript"><img src="assets/projects/script-xampp.jpg?v=2" alt="StartXampScript" width="100%" /></a>
       <b><a href="https://github.com/dannymedinacoronel/StartXampScript">StartXampScript</a></b><br/>
       <sub>Arranca XAMPP y el entorno de desarrollo local.</sub>
     </td>
