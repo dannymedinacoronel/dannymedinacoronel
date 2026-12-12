@@ -274,14 +274,6 @@ danny@barcelona:~$ cat perfil.json
   <img src="https://streak-stats.demolab.com?user=dannymedinacoronel&theme=tokyonight&hide_border=true&background=0D1117&ring=00FFCC&fire=7B2FF7&currStreakLabel=00FFCC&locale=es" alt="Racha de contribuciones" />
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dannymedinacoronel/dannymedinacoronel/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dannymedinacoronel/dannymedinacoronel/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/dannymedinacoronel/dannymedinacoronel/output/github-snake-dark.svg" alt="Serpiente comiéndose mis contribuciones" width="100%" />
-  </picture>
-</p>
-
 ---
 
 <p align="center">
