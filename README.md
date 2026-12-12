@@ -119,7 +119,7 @@ danny@barcelona:~$ cat perfil.json
     <td width="50%" valign="top">
       <a href="https://github.com/dannymedinacoronel/FreeTV-TCL"><img src="assets/projects/freetv.jpg" alt="FreeTV-TCL" width="100%" /></a>
       <h3>📺 <a href="https://github.com/dannymedinacoronel/FreeTV-TCL">FreeTV-TCL</a></h3>
-      Versión adaptada y optimizada de <a href="https://github.com/mihirgupta0900/tv-home">tv-home</a> para <b>televisores con Android TV</b>, probada en un <b>TD Systems</b> (Changhong, Android 14, 1 GB de RAM): menú en español para Windows, launcher estilo Apple TV, limpieza reversible y diagnóstico por <b>ADB inalámbrico</b>. Sin root.
+      Versión adaptada y optimizada de <a href="https://github.com/mihirgupta0900/tv-home">tv-home</a> para <b>televisores con Android TV</b>, llevada a un modelo que el original no había probado: un <b>TD Systems</b> con Android 14 y solo 1 GB de RAM, con el launcher recompilado para que funcione. Incluye un menú en español para Windows, launcher estilo Apple TV, limpieza reversible y diagnóstico por <b>ADB inalámbrico</b>. Sin root.
       <br/><br/>
       <a href="https://github.com/dannymedinacoronel/FreeTV-TCL/releases/latest"><img src="https://img.shields.io/github/v/release/dannymedinacoronel/FreeTV-TCL?style=flat-square&label=Descargar&color=22c55e" alt="Descargar" /></a>
       <img src="https://img.shields.io/badge/ADB-3DDC84?style=flat-square&logo=android&logoColor=white" alt="ADB" />
