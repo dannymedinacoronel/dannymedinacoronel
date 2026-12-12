@@ -83,65 +83,107 @@ danny@barcelona:~$ cat perfil.json
 
 ---
 
-## 🚀 Lo último que he construido
+## 🚀 Proyectos destacados
+
+<!-- Proyecto estrella -->
+<p align="center">
+  <a href="https://github.com/dannymedinacoronel/RunWindowsRun"><img src="assets/projects/runwindowsrun.jpg" alt="RunWindowsRun — diagnóstico de Windows" width="100%" /></a>
+</p>
+
+<h3 align="center">⚡ <a href="https://github.com/dannymedinacoronel/RunWindowsRun">RunWindowsRun</a> — haz que tu Windows vuelva a correr</h3>
+
+<p align="center">
+  <b>Diagnóstico en un clic</b> y <b>29 ajustes reversibles</b> para Windows 10/11: rendimiento, Explorador, privacidad y limpieza,<br/>sin instaladores, sin anuncios y sin tocar los efectos visuales.
+</p>
+
+<p align="center">
+  <a href="https://github.com/dannymedinacoronel/RunWindowsRun"><img src="https://img.shields.io/badge/Ver_proyecto-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver proyecto" /></a>
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/Windows_10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
+  <img src="https://img.shields.io/badge/Licencia-MIT-7C5CFF?style=for-the-badge" alt="MIT" />
+</p>
+
+<br/>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/dannymedinacoronel/RunWindowsRun">RunWindowsRun</a></h3>
-      <a href="https://github.com/dannymedinacoronel/RunWindowsRun"><img src="https://raw.githubusercontent.com/dannymedinacoronel/RunWindowsRun/main/docs/diagnostico.png" alt="RunWindowsRun" width="100%" /></a>
-      <p>Haz que tu Windows vuelva a correr: <b>diagnóstico en un clic</b> y <b>29 ajustes reversibles</b> para Windows 10/11 — rendimiento, Explorador, privacidad y limpieza — sin tocar los efectos visuales.</p>
-      <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
-      <img src="https://img.shields.io/badge/Windows_10%2F11-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
-      <img src="https://img.shields.io/badge/licencia-MIT-7C5CFF?style=flat-square" alt="MIT" />
+      <a href="https://dannymedinacoronel.github.io/WeCelebrate/"><img src="assets/projects/wecelebrate.jpg" alt="WeCelebrate" width="100%" /></a>
+      <h3>💐 <a href="https://dannymedinacoronel.github.io/WeCelebrate/">WeCelebrate</a></h3>
+      Tarjetas que <b>viajan enteras dentro de un enlace</b>, sin registro ni servidor: ramo virtual en 3D, 48 celebraciones, 6 idiomas y QR imprimible.
+      <br/><br/>
+      <a href="https://dannymedinacoronel.github.io/WeCelebrate/"><img src="https://img.shields.io/badge/▶_Demo_en_vivo-00ffcc?style=flat-square&labelColor=0d1117" alt="Demo" /></a>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="3D" />
     </td>
     <td width="50%" valign="top">
-      <h3>💐 <a href="https://dannymedinacoronel.github.io/WeCelebrate/">WeCelebrate</a></h3>
-      <p>Estudio multilingüe para crear tarjetas que <b>viajan enteras dentro de un enlace</b>, sin registro ni servidor: ramo virtual en 3D, 48 celebraciones, 6 idiomas, invitaciones con cuenta atrás y QR imprimible.</p>
-      <a href="https://dannymedinacoronel.github.io/WeCelebrate/"><img src="https://img.shields.io/badge/▶_Probar_en_vivo-00ffcc?style=for-the-badge&logoColor=0d1117" alt="Demo en vivo" /></a>
-      <br/><br/>
+      <a href="https://github.com/dannymedinacoronel/FreeTV-TCL"><img src="assets/projects/freetv.jpg" alt="FreeTV-TCL" width="100%" /></a>
       <h3>📺 <a href="https://github.com/dannymedinacoronel/FreeTV-TCL">FreeTV-TCL</a></h3>
-      <p>Herramienta comunitaria para configurar y aligerar televisores TCL con Android TV por <b>ADB inalámbrico</b>: launcher alternativo, animaciones, apps y diagnóstico. Sin root.</p>
-      <a href="https://github.com/dannymedinacoronel/FreeTV-TCL/releases/latest"><img src="https://img.shields.io/github/v/release/dannymedinacoronel/FreeTV-TCL?style=flat-square&label=Descargar&color=3b82f6" alt="Descargar" /></a>
+      Configura y aligera televisores TCL con Android TV por <b>ADB inalámbrico</b>: launcher alternativo, animaciones, apps y diagnóstico. Sin root.
+      <br/><br/>
+      <a href="https://github.com/dannymedinacoronel/FreeTV-TCL/releases/latest"><img src="https://img.shields.io/github/v/release/dannymedinacoronel/FreeTV-TCL?style=flat-square&label=Descargar&color=22c55e" alt="Descargar" /></a>
       <img src="https://img.shields.io/badge/ADB-3DDC84?style=flat-square&logo=android&logoColor=white" alt="ADB" />
       <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/dannymedinacoronel/Proyecto-Dron-Hacker-final-de-curso-ASIR"><img src="assets/projects/dron.jpg" alt="Dron Hacker" width="100%" /></a>
+      <h3>🛸 <a href="https://github.com/dannymedinacoronel/Proyecto-Dron-Hacker-final-de-curso-ASIR">Dron Hacker</a></h3>
+      Proyecto final de ASIR: dron de auditoría con hardware y software embebido para pruebas de seguridad inalámbrica desde el aire.
+      <br/><br/>
+      <a href="https://www.academia.edu/43263239/T%C3%A9cnicas_de_penetraci%C3%B3n_y_explotaci%C3%B3n_de_sistemas_inform%C3%A1ticos_modernas"><img src="https://img.shields.io/badge/Documentación-Academia.edu-3b82f6?style=flat-square&logo=readthedocs&logoColor=white" alt="Documentación" /></a>
+      <img src="https://img.shields.io/badge/Wireless-Audit-7b2ff7?style=flat-square" alt="Wireless" />
+      <img src="https://img.shields.io/badge/Red_Team-ef4444?style=flat-square" alt="Red Team" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/dannymedinacoronel/kaniko"><img src="assets/projects/kaniko.jpg" alt="Kaniko" width="100%" /></a>
+      <h3>📦 <a href="https://github.com/dannymedinacoronel/kaniko">Kaniko en Kubernetes</a></h3>
+      Laboratorio de construcción de imágenes <b>sin privilegios de root</b> dentro del clúster, con despliegue en réplicas y servicio NodePort.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins" />
     </td>
   </tr>
 </table>
 
 ---
 
-## 🗂️ Más proyectos
+## 🌐 Webs y clientes
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🛸 <a href="https://github.com/dannymedinacoronel/Proyecto-Dron-Hacker-final-de-curso-ASIR">Dron Hacker — proyecto final ASIR</a></h4>
-      Dron de auditoría con hardware y software embebido para pruebas de seguridad inalámbrica y de redes desde el aire.<br/><br/>
-      <img src="https://img.shields.io/badge/Wireless-Audit-7b2ff7?style=flat-square" alt="Wireless" />
-      <img src="https://img.shields.io/badge/Red_Team-Hacking-ef4444?style=flat-square" alt="Hacking" />
+      <a href="https://dannymedinacoronel.github.io/marketplace-extensiones/"><img src="assets/projects/marketplace.jpg" alt="Marketplace de extensiones" width="100%" /></a>
+      <h4>🛒 <a href="https://dannymedinacoronel.github.io/marketplace-extensiones/">Marketplace de extensiones</a></h4>
+      Catálogo propio de todas mis extensiones, con capturas, novedades e instalación.
     </td>
     <td width="50%" valign="top">
-      <h4>📦 <a href="https://github.com/dannymedinacoronel/kaniko">Kaniko</a></h4>
-      Construcción segura de imágenes de contenedores dentro de Kubernetes, sin privilegios de root.<br/><br/>
-      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-      <img src="https://img.shields.io/badge/Containers-Security-00ffcc?style=flat-square" alt="Containers" />
+      <a href="https://github.com/dannymedinacoronel/demkor-web"><img src="assets/projects/demkor.jpg" alt="DEMKOR Consultants" width="100%" /></a>
+      <h4>🏢 <a href="https://github.com/dannymedinacoronel/demkor-web">DEMKOR Consultants</a></h4>
+      Web de la consultora informática DEMKOR, hermana de la plataforma MyStock Prime.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>⛪ <a href="https://github.com/dannymedinacoronel/parroquiasantateresabcn.org">Parroquia Santa Teresa BCN</a></h4>
-      Desarrollo y mantenimiento de la web oficial de la Parroquia de Santa Teresa en Barcelona.<br/><br/>
-      <img src="https://img.shields.io/badge/Web-Online-3b82f6?style=flat-square" alt="Web" />
+      <a href="https://www.parroquiasantateresabcn.org/"><img src="assets/projects/parroquia.jpg" alt="Parroquia Santa Teresa de Jesús" width="100%" /></a>
+      <h4>⛪ <a href="https://www.parroquiasantateresabcn.org/">Parroquia Santa Teresa BCN</a></h4>
+      Desarrollo y mantenimiento de la web oficial de la parroquia en Barcelona.
     </td>
     <td width="50%" valign="top">
-      <h4>🔒 En desarrollo privado</h4>
-      🛍️ <b>Bizorganizator</b> — gestión integral de tiendas de ropa (Node.js · MongoDB · Supabase)<br/>
-      📝 <b>Free PDF Editor</b> — editor de PDF en el navegador, sin subir nada a servidores<br/>
-      🏪 <b>App Tienda</b> — app multiplataforma de catálogo y ventas
+      <a href="https://github.com/dannymedinacoronel/PortfolioValentinaArbelaez"><img src="assets/projects/portfolio.jpg" alt="Portfolio de Valentina Arbeláez" width="100%" /></a>
+      <h4>🎨 <a href="https://github.com/dannymedinacoronel/PortfolioValentinaArbelaez">Portfolio de Valentina Arbeláez</a></h4>
+      Portfolio web adaptable para una marca personal de danza, con carrusel de vídeos.
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <sub>🔒 En desarrollo privado: <b>Bizorganizator</b> (gestión de tiendas de ropa) · <b>Free PDF Editor</b> (edición de PDF en el navegador) · <b>App Tienda</b> (catálogo y ventas)</sub>
+</p>
+
+### 🗃️ Archivo
 
 <details>
 <summary><b>💀 Seguridad ofensiva</b></summary>
@@ -171,13 +213,11 @@ danny@barcelona:~$ cat perfil.json
 </details>
 
 <details>
-<summary><b>🌐 Webs para clientes y 🎓 proyectos académicos</b></summary>
+<summary><b>🎓 Proyectos académicos</b></summary>
 <br/>
 
 | Proyecto | Qué es |
 |---|---|
-| 🎨 [Portfolio de Valentina Arbeláez](https://github.com/dannymedinacoronel/PortfolioValentinaArbelaez) | Portfolio web interactivo y adaptable para una marca personal. |
-| 🏢 [DEMKOR Consultants](https://github.com/dannymedinacoronel/demkor-web) | Web de la consultora DEMKOR, hermana de MyStock Prime. |
 | 🎓 [Proyecto final de curso](https://github.com/dannymedinacoronel/proyecto-final-de-curso) · [Proyectos DAW2](https://github.com/dannymedinacoronel/Proyectos_daw2) | Proyectos del ciclo DAW en Jesuïtes El Clot. |
 | ☕ [daw2_m003uf4](https://github.com/dannymedinacoronel/daw2_m003uf4_projecte_medina_coronel) · [daw2_m07uf1 (grupo 4)](https://github.com/dannymedinacoronel/daw2_m07uf1_projecte_2021_2022_grup4) | Prácticas en Java y PHP. |
 | 🟢 [NODE-JS](https://github.com/dannymedinacoronel/NODE-JS) · [3php](https://github.com/dannymedinacoronel/3php) · [PRUEBA2PHP](https://github.com/dannymedinacoronel/PRUEBA2PHP) | Ejercicios de Node.js y PHP. |
