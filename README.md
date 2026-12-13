@@ -210,9 +210,9 @@ danny@barcelona:~$ cat perfil.json
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.parroquiasantateresabcn.org/"><img src="assets/projects/parroquia.jpg?v=2" alt="Parroquia Santa Teresa de Jesús" width="100%" /></a>
-      <h4>⛪ <a href="https://www.parroquiasantateresabcn.org/">Parroquia Santa Teresa BCN</a></h4>
-      Web completa para una parroquia de Barcelona: horarios vivos, agenda, panel para el equipo, editor visual y 3 idiomas. <a href="https://github.com/dannymedinacoronel/parroquia-santa-teresa-web">Ver el proyecto</a>.
+      <a href="https://github.com/dannymedinacoronel/parroquia-santa-teresa-web"><img src="assets/projects/parroquia.jpg?v=3" alt="Parroquia Santa Teresa de Jesús" width="100%" /></a>
+      <h4>⛪ <a href="https://github.com/dannymedinacoronel/parroquia-santa-teresa-web">Parroquia Santa Teresa BCN</a></h4>
+      Web para una parroquia de Barcelona: horarios, agenda, sacramentos, galería y revista, en 3 idiomas y adaptada al móvil. <a href="https://parroquiasantateresabcn.netlify.app">Ver la web</a>.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/dannymedinacoronel/PortfolioValentinaArbelaez"><img src="assets/projects/portfolio.jpg" alt="Portfolio de Valentina Arbeláez" width="100%" /></a>
